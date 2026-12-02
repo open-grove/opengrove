@@ -330,7 +330,7 @@
     "openid-client": "^6.8.8",
     "pi-agent-core-legacy": "npm:@earendil-works/pi-agent-core@0.85.1",
     "pi-ai-legacy": "npm:@earendil-works/pi-ai@0.85.1",
-    "tar": "7.5.22",
+    "tar": "8.0.2",
     "undici": "7.30.0",
     "zod": "^4.5.4"
   },
